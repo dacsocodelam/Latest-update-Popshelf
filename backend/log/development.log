@@ -21543,3 +21543,88 @@ Completed 200 OK in 1ms (ActiveRecord: 0.0ms | Allocations: 399)
 Completed 200 OK in 1ms (ActiveRecord: 0.0ms | Allocations: 336)
 
 
+Started GET "/api/v1/products" for ::1 at 2026-01-13 10:00:28 +0900
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+Processing by Api::V1::ProductsController#index as */*
+  [1m[36mProduct Load (0.1ms)[0m  [1m[34mSELECT "products".* FROM "products" /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/controllers/api/v1/products_controller.rb:16:in `index'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 35 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 36 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 37 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 38 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.2ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 39 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 40 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 41 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Blob Load (0.1ms)[0m  [1m[34mSELECT "active_storage_blobs".* FROM "active_storage_blobs" WHERE "active_storage_blobs"."id" = 11 LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 42 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Blob Load (0.1ms)[0m  [1m[34mSELECT "active_storage_blobs".* FROM "active_storage_blobs" WHERE "active_storage_blobs"."id" = 12 LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+Completed 200 OK in 572ms (Views: 0.2ms | ActiveRecord: 5.9ms | Allocations: 47120)
+
+
+Started GET "/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTEsInB1ciI6ImJsb2JfaWQifX0=--09aaffc028286792ea59b8ba54a75513923033d9/%E5%90%9B%E3%81%AE%E5%90%8D%E3%81%AF.jpg" for ::1 at 2026-01-13 10:00:28 +0900
+Started GET "/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTIsInB1ciI6ImJsb2JfaWQifX0=--fbe2720f10ecf4e1e0b0031a775d6ed88ce9ba04/%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA.jpg" for ::1 at 2026-01-13 10:00:28 +0900
+Started GET "/api/v1/products" for ::1 at 2026-01-13 10:00:28 +0900
+Processing by Api::V1::ProductsController#index as */*
+  [1m[36mProduct Load (0.1ms)[0m  [1m[34mSELECT "products".* FROM "products" /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/controllers/api/v1/products_controller.rb:16:in `index'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 35 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 36 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 37 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 38 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.2ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 39 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 40 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 41 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Blob Load (0.1ms)[0m  [1m[34mSELECT "active_storage_blobs".* FROM "active_storage_blobs" WHERE "active_storage_blobs"."id" = 11 LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Attachment Load (0.1ms)[0m  [1m[34mSELECT "active_storage_attachments".* FROM "active_storage_attachments" WHERE "active_storage_attachments"."record_id" = 42 AND "active_storage_attachments"."record_type" = 'Product' AND "active_storage_attachments"."name" = 'cover_photo' LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+  [1m[36mActiveStorage::Blob Load (0.1ms)[0m  [1m[34mSELECT "active_storage_blobs".* FROM "active_storage_blobs" WHERE "active_storage_blobs"."id" = 12 LIMIT 1 /*action='index',application='Backend',controller='products'*/[0m
+  ↳ app/models/product.rb:6:in `cover_photo_url'
+Completed 200 OK in 19ms (Views: 0.2ms | ActiveRecord: 1.2ms | Allocations: 8318)
+
+
+Processing by ActiveStorage::Blobs::RedirectController#show as JPEG
+  Parameters: {"signed_id"=>"eyJfcmFpbHMiOnsiZGF0YSI6MTIsInB1ciI6ImJsb2JfaWQifX0=--fbe2720f10ecf4e1e0b0031a775d6ed88ce9ba04", "filename"=>"進撃の巨人"}
+Processing by ActiveStorage::Blobs::RedirectController#show as JPEG
+  Parameters: {"signed_id"=>"eyJfcmFpbHMiOnsiZGF0YSI6MTEsInB1ciI6ImJsb2JfaWQifX0=--09aaffc028286792ea59b8ba54a75513923033d9", "filename"=>"君の名は"}
+  [1m[36mActiveStorage::Blob Load (0.1ms)[0m  [1m[34mSELECT "active_storage_blobs".* FROM "active_storage_blobs" WHERE "active_storage_blobs"."id" = 12 LIMIT 1 /*action='show',application='Backend',controller='redirect'*/[0m
+  [1m[36mActiveStorage::Blob Load (0.9ms)[0m  [1m[34mSELECT "active_storage_blobs".* FROM "active_storage_blobs" WHERE "active_storage_blobs"."id" = 11 LIMIT 1 /*action='show',application='Backend',controller='redirect'*/[0m
+[36m  Disk Storage (54.0ms) [0m[34mGenerated URL for file at key: o4se7x1eojo0m9euzvid64r8xtpn (http://localhost:3000/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiJvNHNlN3gxZW9qbzBtOWV1enZpZDY0cjh4dHBuIiwiZGlzcG9zaXRpb24iOiJpbmxpbmU7IGZpbGVuYW1lPVwiJTNGJTNGJTNGJTNGLmpwZ1wiOyBmaWxlbmFtZSo9VVRGLTgnJyVFNSU5MCU5QiVFMyU4MSVBRSVFNSU5MCU4RCVFMyU4MSVBRi5qcGciLCJjb250ZW50X3R5cGUiOiJpbWFnZS9qcGVnIiwic2VydmljZV9uYW1lIjoibG9jYWwifSwiZXhwIjoiMjAyNi0wMS0xM1QwMTowNToyOS40MDBaIiwicHVyIjoiYmxvYl9rZXkifX0=--d5b89e3a90c2e10f794c804bec923cefdd91340f/%E5%90%9B%E3%81%AE%E5%90%8D%E3%81%AF.jpg)[0m
+Redirected to http://localhost:3000/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiJvNHNlN3gxZW9qbzBtOWV1enZpZDY0cjh4dHBuIiwiZGlzcG9zaXRpb24iOiJpbmxpbmU7IGZpbGVuYW1lPVwiJTNGJTNGJTNGJTNGLmpwZ1wiOyBmaWxlbmFtZSo9VVRGLTgnJyVFNSU5MCU5QiVFMyU4MSVBRSVFNSU5MCU4RCVFMyU4MSVBRi5qcGciLCJjb250ZW50X3R5cGUiOiJpbWFnZS9qcGVnIiwic2VydmljZV9uYW1lIjoibG9jYWwifSwiZXhwIjoiMjAyNi0wMS0xM1QwMTowNToyOS40MDBaIiwicHVyIjoiYmxvYl9rZXkifX0=--d5b89e3a90c2e10f794c804bec923cefdd91340f/%E5%90%9B%E3%81%AE%E5%90%8D%E3%81%AF.jpg
+Completed 302 Found in 164ms (ActiveRecord: 1.4ms | Allocations: 6943)
+
+
+[36m  Disk Storage (59.0ms) [0m[34mGenerated URL for file at key: qp7tvql6yf0qyfyix1dpm8jqwqy9 (http://localhost:3000/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiJxcDd0dnFsNnlmMHF5ZnlpeDFkcG04anF3cXk5IiwiZGlzcG9zaXRpb24iOiJpbmxpbmU7IGZpbGVuYW1lPVwiJTNGJTNGJTNGJTNGJTNGLmpwZ1wiOyBmaWxlbmFtZSo9VVRGLTgnJyVFOSU4MCVCMiVFNiU5MiU4MyVFMyU4MSVBRSVFNSVCNyVBOCVFNCVCQSVCQS5qcGciLCJjb250ZW50X3R5cGUiOiJpbWFnZS9qcGVnIiwic2VydmljZV9uYW1lIjoibG9jYWwifSwiZXhwIjoiMjAyNi0wMS0xM1QwMTowNToyOS40MDJaIiwicHVyIjoiYmxvYl9rZXkifX0=--f4f9ee533491cb51316bd15aaf7535b4fff62ab4/%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA.jpg)[0m
+Redirected to http://localhost:3000/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiJxcDd0dnFsNnlmMHF5ZnlpeDFkcG04anF3cXk5IiwiZGlzcG9zaXRpb24iOiJpbmxpbmU7IGZpbGVuYW1lPVwiJTNGJTNGJTNGJTNGJTNGLmpwZ1wiOyBmaWxlbmFtZSo9VVRGLTgnJyVFOSU4MCVCMiVFNiU5MiU4MyVFMyU4MSVBRSVFNSVCNyVBOCVFNCVCQSVCQS5qcGciLCJjb250ZW50X3R5cGUiOiJpbWFnZS9qcGVnIiwic2VydmljZV9uYW1lIjoibG9jYWwifSwiZXhwIjoiMjAyNi0wMS0xM1QwMTowNToyOS40MDJaIiwicHVyIjoiYmxvYl9rZXkifX0=--f4f9ee533491cb51316bd15aaf7535b4fff62ab4/%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA.jpg
+Completed 302 Found in 167ms (ActiveRecord: 0.1ms | Allocations: 7636)
+
+
+Started GET "/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiJvNHNlN3gxZW9qbzBtOWV1enZpZDY0cjh4dHBuIiwiZGlzcG9zaXRpb24iOiJpbmxpbmU7IGZpbGVuYW1lPVwiJTNGJTNGJTNGJTNGLmpwZ1wiOyBmaWxlbmFtZSo9VVRGLTgnJyVFNSU5MCU5QiVFMyU4MSVBRSVFNSU5MCU4RCVFMyU4MSVBRi5qcGciLCJjb250ZW50X3R5cGUiOiJpbWFnZS9qcGVnIiwic2VydmljZV9uYW1lIjoibG9jYWwifSwiZXhwIjoiMjAyNi0wMS0xM1QwMTowNToyOS40MDBaIiwicHVyIjoiYmxvYl9rZXkifX0=--d5b89e3a90c2e10f794c804bec923cefdd91340f/%E5%90%9B%E3%81%AE%E5%90%8D%E3%81%AF.jpg" for ::1 at 2026-01-13 10:00:29 +0900
+Started GET "/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiJxcDd0dnFsNnlmMHF5ZnlpeDFkcG04anF3cXk5IiwiZGlzcG9zaXRpb24iOiJpbmxpbmU7IGZpbGVuYW1lPVwiJTNGJTNGJTNGJTNGJTNGLmpwZ1wiOyBmaWxlbmFtZSo9VVRGLTgnJyVFOSU4MCVCMiVFNiU5MiU4MyVFMyU4MSVBRSVFNSVCNyVBOCVFNCVCQSVCQS5qcGciLCJjb250ZW50X3R5cGUiOiJpbWFnZS9qcGVnIiwic2VydmljZV9uYW1lIjoibG9jYWwifSwiZXhwIjoiMjAyNi0wMS0xM1QwMTowNToyOS40MDJaIiwicHVyIjoiYmxvYl9rZXkifX0=--f4f9ee533491cb51316bd15aaf7535b4fff62ab4/%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA.jpg" for ::1 at 2026-01-13 10:00:29 +0900
+Processing by ActiveStorage::DiskController#show as JPEG
+  Parameters: {"encoded_key"=>"[FILTERED]", "filename"=>"君の名は"}
+Processing by ActiveStorage::DiskController#show as JPEG
+  Parameters: {"encoded_key"=>"[FILTERED]", "filename"=>"進撃の巨人"}
+Completed 200 OK in 2ms (ActiveRecord: 0.0ms | Allocations: 399)
+
+
+Completed 200 OK in 1ms (ActiveRecord: 0.0ms | Allocations: 334)
+
+
